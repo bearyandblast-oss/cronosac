@@ -1,0 +1,18 @@
+name: CronosAC
+version: 1.0.0
+main: net.cronosac.paper.CronosAC
+api-version: '1.21'
+authors: [CronosAC]
+description: Conservative Survival anti-cheat checks and staff alerts.
+commands:
+  cronosac:
+    description: CronosAC staff commands
+    aliases: [ac]
+    permission: cronosac.staff
+permissions:
+  cronosac.staff:
+    description: Use CronosAC staff commands and receive alerts
+    default: op
+  cronosac.bypass:
+    description: Bypass CronosAC checks
+    default: false
