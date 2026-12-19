@@ -1,0 +1,22 @@
+profile: survival
+alerts:
+  alert-at-violations: 3
+checks:
+  speed:
+    enabled: true
+    max-horizontal-per-tick: 0.88
+  flight:
+    enabled: true
+    max-air-ticks: 32
+  reach:
+    enabled: true
+    max-distance: 3.65
+  killaura:
+    enabled: true
+    max-attacks-per-second: 16
+  blockreach:
+    enabled: true
+    max-distance: 5.2
+  timer:
+    enabled: true
+    max-moves-per-second: 25
